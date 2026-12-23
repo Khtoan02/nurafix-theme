@@ -841,32 +841,27 @@ $assets_uri = get_template_directory_uri() . '/assets';
   <!-- ========== FOOTER (#contact) ========== -->
   <footer class="site-footer" id="contact">
     <div class="container footer-grid">
+      <!-- Brand & Contact (Left - 4 cols) -->
       <div class="footer-brand-col">
-        <div>
-          <p class="footer-sub">Một sản phẩm của</p>
-          <img src="<?php echo esc_url($assets_uri . '/img/dawnbridge-logo-white.png'); ?>" alt="Dawn Bridge - Lift Lives, Spread Love" class="footer-logo-img" />
-          <div class="footer-certs">
-            <span>GMP Certified</span>
-            <span>MeSTI</span>
-            <span>Made in Malaysia</span>
-          </div>
+        <div class="footer-brand-lockup">
+          <a href="#home" class="footer-product-mark">NURA-<span>FIX</span></a>
+          <span class="footer-brand-pipe" aria-hidden="true">|</span>
+          <a href="https://www.dawnbridge.vn" target="_blank" rel="noopener noreferrer" aria-label="Dawn Bridge Vietnam">
+            <img src="<?php echo esc_url($assets_uri . '/img/dawnbridge-logo-white.png'); ?>" alt="Dawn Bridge - Lift Lives, Spread Love" class="footer-logo-img" />
+          </a>
         </div>
-      </div>
 
-      <div class="footer-social-col">
-        <div class="footer-address">
-          <p><strong>Chủ sở hữu sản phẩm:</strong> DAWN BRIDGE SDN BHD</p>
-          <p><strong>Nhà sản xuất:</strong> OMEGA HEALTH PRODUCTS SDN BHD</p>
-          <p><strong>Nhập khẩu và Phân phối:</strong> CÔNG TY TNHH THỰC PHẨM NP<br />
-            ĐT: <a href="tel:0869858268" style="color:var(--honey-bright); font-weight:700;">0869.858.268</a> · Website: <a href="https://www.dawnbridge.vn" target="_blank" rel="noopener noreferrer" style="color:var(--honey-bright); font-weight:700;">www.dawnbridge.vn</a>
-          </p>
+        <div class="footer-hotline-card">
+          <p class="footer-hotline-label">Tổng đài CSKH</p>
+          <a href="tel:0869858268" class="footer-hotline-phone">0869 858 268</a>
+          <a href="mailto:cskh.dawnbridge@gmail.com" class="footer-hotline-email">cskh.dawnbridge@gmail.com</a>
         </div>
 
         <div class="circle-btn-row">
           <a href="https://www.dawnbridge.vn" target="_blank" rel="noopener noreferrer" class="circle-btn" aria-label="Website Dawn Bridge" title="Website chính thức">
             <svg viewBox="0 0 24 24" fill="none"><circle cx="12" cy="12" r="9" stroke="currentColor" stroke-width="2"/><path d="M3 12h18M12 3c2.6 2.8 4 5.9 4 9s-1.4 6.2-4 9c-2.6-2.8-4-5.9-4-9s1.4-6.2 4-9Z" stroke="currentColor" stroke-width="2"/></svg>
           </a>
-          <a href="mailto:cskh@npfood.vn" class="circle-btn" aria-label="Email NP Food" title="Gửi email CSKH">
+          <a href="mailto:cskh.dawnbridge@gmail.com" class="circle-btn" aria-label="Email Dawn Bridge" title="Gửi email CSKH">
             <svg viewBox="0 0 24 24" fill="none"><rect x="3" y="5" width="18" height="14" rx="2" stroke="currentColor" stroke-width="2"/><path d="m4 7 8 6 8-6" stroke="currentColor" stroke-width="2" stroke-linecap="round"/></svg>
           </a>
           <button type="button" class="circle-btn" id="openContactIconBtn" aria-label="Gửi yêu cầu tư vấn" title="Đăng ký tư vấn">
@@ -874,10 +869,54 @@ $assets_uri = get_template_directory_uri() . '/assets';
           </button>
         </div>
       </div>
+
+      <!-- Distributor & Manufacturer Info (Middle - 5 cols) -->
+      <div class="footer-info-col">
+        <div class="footer-info-block">
+          <h4 class="footer-col-title">Nhập Khẩu &amp; Phân Phối Tại Việt Nam</h4>
+          <p class="footer-company-name">CÔNG TY TNHH THỰC PHẨM NP (NP FOOD COMPANY LIMITED)</p>
+          <p class="footer-meta-line">
+            <svg viewBox="0 0 20 20" fill="none" aria-hidden="true"><path d="M10 18s6-4.6 6-9.5a6 6 0 1 0-12 0C4 13.4 10 18 10 18Z" stroke="currentColor" stroke-width="1.8"/><circle cx="10" cy="8.5" r="2" stroke="currentColor" stroke-width="1.8"/></svg>
+            <span>Tổ 4, Quang Minh, Hà Nội, Việt Nam.</span>
+          </p>
+          <p class="footer-meta-line">
+            <svg viewBox="0 0 20 20" fill="none" aria-hidden="true"><rect x="2.5" y="4.5" width="15" height="11" rx="2" stroke="currentColor" stroke-width="1.8"/><path d="M6 9h3.5M6 12h8" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"/></svg>
+            <span>MST / TIN: 0109082378</span>
+          </p>
+        </div>
+
+        <div class="footer-info-block footer-info-divider">
+          <h4 class="footer-col-subtitle">Chủ Sở Hữu &amp; Sản Xuất (Malaysia)</h4>
+          <p><strong>Owner:</strong> DAWN BRIDGE SDN BHD</p>
+          <p class="footer-small-addr">29 &amp; 29-01, Jalan Kempas Utama 1/3, Taman Kempas Utama, 81300 Johor Bahru, Johor, Malaysia.</p>
+          <p class="footer-mfg-line"><strong>Manufacturer:</strong> OMEGA HEALTH PRODUCTS SDN BHD</p>
+          <p class="footer-small-addr">No. 30, Jalan Mega A, Bandar Teknologi Kajang, 43500 Semenyih, Selangor, Malaysia.</p>
+        </div>
+      </div>
+
+      <!-- Certifications & QR (Right - 3 cols) -->
+      <div class="footer-cert-col">
+        <h4 class="footer-col-title">Chứng Nhận Quốc Tế</h4>
+        <div class="footer-cert-badges">
+          <div class="footer-cert-circle" title="GMP Certified Malaysia">
+            <img src="<?php echo esc_url($assets_uri . '/img/cert-gmp.png'); ?>" alt="Chứng nhận GMP Malaysia" />
+          </div>
+          <div class="footer-cert-circle" title="MeSTI Food Safety Malaysia">
+            <img src="<?php echo esc_url($assets_uri . '/img/cert-mesti.png'); ?>" alt="Chứng nhận MeSTI Malaysia" />
+          </div>
+          <div class="footer-cert-circle" title="Made in Malaysia">
+            <img src="<?php echo esc_url($assets_uri . '/img/cert-malaysia.png'); ?>" alt="Made in Malaysia" />
+          </div>
+        </div>
+        <div class="footer-qr-card">
+          <img src="https://api.qrserver.com/v1/create-qr-code/?size=100x100&amp;data=https://www.dawnbridge.vn" alt="QR Code Dawn Bridge" width="84" height="84" loading="lazy" />
+          <span>Scan for info</span>
+        </div>
+      </div>
     </div>
 
     <div class="container footer-bottom">
-      <p>© 2026 Dawn Bridge Sdn Bhd.</p>
+      <p>© 2026 DawnBridge Vietnam. All rights reserved.</p>
       <p class="footer-disclaimer">
         Thực phẩm này không phải là thuốc và không có tác dụng thay thế thuốc chữa bệnh.
       </p>

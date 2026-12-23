@@ -1,0 +1,75 @@
+/*
+Theme Name: Dawn Bridge NURA-FIX
+Theme URI: https://dawnbridge.care
+Author: Khanh Toan & TD Team
+Author URI: https://dawnbridge.care
+Description: Giao diện WordPress landing page chuyên biệt cho sản phẩm Dawn Bridge® NURA-FIX – Thực phẩm bổ sung hỗ trợ tập trung, điều hòa cảm giác, ngôn ngữ và vận động cho trẻ. Thiết kế không cần plugin, tối ưu tốc độ tải trang và responsive đa thiết bị.
+Version: 1.0.0
+Requires at least: 6.0
+Tested up to: 6.7
+Requires PHP: 7.4
+License: GNU General Public License v2 or later
+License URI: http://www.gnu.org/licenses/gpl-2.0.html
+Text Domain: nurafix
+Tags: one-column, custom-logo, full-width-template, featured-images, translation-ready
+*/
+
+/* WordPress Core Accessibility & Alignment Utilities */
+.screen-reader-text {
+  border: 0;
+  clip: rect(1px, 1px, 1px, 1px);
+  clip-path: inset(50%);
+  height: 1px;
+  margin: -1px;
+  overflow: hidden;
+  padding: 0;
+  position: absolute !important;
+  width: 1px;
+  word-wrap: normal !important;
+}
+
+.screen-reader-text:focus {
+  background-color: #ffffff;
+  border-radius: 4px;
+  box-shadow: 0 0 8px rgba(0, 0, 0, 0.25);
+  clip: auto !important;
+  clip-path: none;
+  color: #1C2B45;
+  display: block;
+  font-size: 0.875rem;
+  font-weight: 700;
+  height: auto;
+  left: 8px;
+  line-height: normal;
+  padding: 12px 20px;
+  text-decoration: none;
+  top: 8px;
+  width: auto;
+  z-index: 100000;
+}
+
+.alignleft {
+  float: left;
+  margin-right: 1.5rem;
+  margin-bottom: 1.5rem;
+}
+
+.alignright {
+  float: right;
+  margin-left: 1.5rem;
+  margin-bottom: 1.5rem;
+}
+
+.aligncenter {
+  display: block;
+  margin-left: auto;
+  margin-right: auto;
+  margin-bottom: 1.5rem;
+}
+
+.alignwide {
+  max-width: 1200px;
+  width: 100%;
+  margin-left: auto;
+  margin-right: auto;
+}
